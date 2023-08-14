@@ -1,6 +1,8 @@
 ## Workouts
 
-You must workout every day, period.  Do one of these if you're not sure what else to do[[workouts]].
+You must workout every day, period.  Do one of these if you're not sure what else to do
+
+[[workouts]].
 
 ## Geometry
 
