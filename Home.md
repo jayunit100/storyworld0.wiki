@@ -1,4 +1,10 @@
-Welcome to the storyworld0 wiki!
+Welcome to the storyworld0 wiki!  We qoute many people on this site, like andrew huberman, jocko willink, and so on.  If at any time these people express political opinions, please know - we don't subscribe to them.  This site is apolitical.  Its not about the group.
+
+It's about: **the individual**. 
+
+**The individual** is a concept which has been left behind by the mass-hysteria of the internet.
+
+It's time to fix that.  Let's go.
 
 ## Note: Physical fitness comes first
 
