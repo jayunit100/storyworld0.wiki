@@ -1,11 +1,8 @@
-```
-” What is really going on? Do these students blindly trust in Google to
-provide them with all the right answers, regardless of the task at hand? 
-- Is the first hit in Google the only thing that really matters? 
-- What is happening to creativity? 
-- What is happening to common sense? 
-```
-https://core.ac.uk/download/pdf/294826448.pdf
+
+- A fully developed human can do 30 pushups and run a mile.
+- A fully developed human can draw a picture of something that inspires their imagination.
+- A fully developed human doesn't need the internet to have fun.
+- A fully developed human can take a joke.
 
 # storyworld0
 
@@ -41,11 +38,6 @@ Now, if you're still here: Welcome to storyworld.
 Balance is important.
 
 Read our [[Warrior-Scientist-Priest]] explanation, which is our proposed model for what a real human being is.
-
-- A fully developed human can do 30 pushups and run a mile.
-- A fully developed human can draw a picture of something that inspires their imagination.
-- A fully developed human doesn't need the internet to have fun.
-- A fully developed human can take a joke.
 
 If you want to learn more about [[Why Storyworld Exists]], there's the link.  Otherwise.  Let's get to work and harden our minds.
 
