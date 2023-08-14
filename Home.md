@@ -1,15 +1,3 @@
-[[meta]] section.
-
-You know why you're here.  
-turn off your phone.  
-let's get to work.
-
-# Become a Warrior Scientist Priest
-
-- [[Warrior-Scientist-Priest]] explanation, which is our proposed model for what a real human being is.
-
-- [[Why Storyworld Exists]], there's the link.  Otherwise.  Let's get to work and harden our minds.
-
 ## Workouts
 
 You must workout every day, period.  Do one of these if you're not sure what else to do[[workouts]].
@@ -34,4 +22,16 @@ Learn to play the [[transformers-deckbuilding-game|Transformers Deckbuilding Gam
 
 Programming languages are a mixture of language, poetry, and mathematics.  Studying them is an
 exploration in hardening of a logical mind.  You must learn programming. 
+
+You know why you're here.  
+turn off your phone.  
+let's get to work.
+
+## Meta
+
+- Read the [[meta]] about page
+
+- Read the [[Warrior-Scientist-Priest]] explanation, which is our proposed model for what a real human being is.
+
+- Read about [[Why Storyworld Exists]], there's the link.  Otherwise.  Let's get to work and harden our minds.
 
