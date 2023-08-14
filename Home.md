@@ -18,7 +18,7 @@ It's about: **the individual**.
 The answer to this is No.  We won't let ourselves become blind pawns of the internet.  If you feel like you 
 are in this category - it's time to fix that.  Let's go.
 
-## Note: Physical fitness comes first
+## Be a Warrior
 
 1) This site is largely about math, science, music, board games, and comic books.
 
