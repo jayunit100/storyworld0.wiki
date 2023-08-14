@@ -1,27 +1,33 @@
-# storyworld0
+[[meta]]
 
-This site is strictly apolitical: [[politics disclaimer]].
+# Become a Warrior Scientist Priest
 
-It's about: **the individual**. 
+- [[Warrior-Scientist-Priest]] explanation, which is our proposed model for what a real human being is.
 
-**The individual** is a concept which has been left behind by the mass-hysteria of the internet.
+- [[Why Storyworld Exists]], there's the link.  Otherwise.  Let's get to work and harden our minds.
 
-The answer to this is No.  We won't let ourselves become blind pawns of the internet.  If you feel like you 
-are in this category - it's time to fix that.  Let's go.
+## Workouts
 
-[[the individual]] 
+You must workout every day, period.  Do one of these if you're not sure what else to do[[workouts]].
 
-## Start with the Workouts
+## Geometry
 
-Our workouts are here: [[workouts]].
-- if you aren't commited to being in peak physical condition, this resource is not for you.  
-- we believe at the heart of everything, is your bodies ability to physically perform under duress.  
+Geometry is the basis for analytical reasoning and developing a mathematical mindset. It's also the basis for programming
 
-## Print me please
+## Physics
 
-- Print out the articles as soon as you can.  Take them with you.  
-- Buy books or check out books from your library which compliment them.
+The basics of physics which fuel's the universe areound us.   Not hiding from the math.
 
-## Let's go
+## Music and Comics
 
-If you're still here: [[Welcome to storyworld]]
+List of canonical stories, music, and comics which form todays modern mythology.
+
+## Boardgames
+
+Learn to play the [[transformers-deckbuilding-game|Transformers Deckbuilding Game Guide]].
+
+## Programming
+
+Programming languages are a mixture of language, poetry, and mathematics.  Studying them is an
+exploration in hardening of a logical mind.  You must learn programming. 
+
