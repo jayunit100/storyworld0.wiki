@@ -1,15 +1,8 @@
-
-- A fully developed human can do 30 pushups and run a mile.
-- A fully developed human can draw a picture of something that inspires their imagination.
-- A fully developed human doesn't need the internet to have fun.
-- A fully developed human can take a joke.
-
 # storyworld0
 
 This site is strictly apolitical: [[politics disclaimer]].
 
-
-It's about: **the individual**. 
+It's about: **[[the individual]]**. 
 
 **The individual** is a concept which has been left behind by the mass-hysteria of the internet.
 
