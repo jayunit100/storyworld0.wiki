@@ -18,7 +18,7 @@ List of canonical stories, music, and comics which form todays modern mythology.
 
 ## Boardgames
 
-Learn to play the [[transformers-deckbuilding-game|Transformers Deckbuilding Game Guide]].
+Learn to play modern [[Boardgames]], storytelling and science fiction, without the internet.
 
 ## Programming
 
