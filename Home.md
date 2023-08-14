@@ -57,6 +57,3 @@ Below are the basic canonical underpinnings of what we believe are today's great
 
 [[transformers-deckbuilding-game|Transformers Deckbuilding Game Guide]]
 
-
-
-> asdf
