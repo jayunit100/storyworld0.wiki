@@ -4,7 +4,18 @@ It's about: **the individual**.
 
 **The individual** is a concept which has been left behind by the mass-hysteria of the internet.
 
-It's time to fix that.  Let's go.
+We qoute Joanna Lindstrom's PHD Thesis as part of the inspiration for why this resource is needed today:
+```
+” What is really going on? Do these students blindly trust in Google to
+provide them with all the right answers, regardless of the task at hand? Is the first hit in
+Google the only thing that really matters? What is happening to creativity? What is
+happening to common sense? Alarm, concern as well as curiosity arose for what the near
+future would bring along. My mind was intrigued....
+```
+https://core.ac.uk/download/pdf/294826448.pdf
+
+The answer to this is No.  We won't let ourselves become blind pawns of the internet.  If you feel like you 
+are in this category - it's time to fix that.  Let's go.
 
 ## Note: Physical fitness comes first
 
@@ -14,35 +25,14 @@ It's time to fix that.  Let's go.
 
 Now, if you're still here: Welcome to storyworld.
 
-## We are all Warrior Scientist Priests
+## The warrior, scientist, priest
 
-We decompose these types of training and experiential wisdom into 3 categories:  The "Warrior", "Scientist", and "Priest".   We believe there is a Warrior, a Scientist, and a Preist in all of us.  As [Jocko's book](https://www.jockopublishing.com/the-code-the-evalution-the-protocol) suggests... We need a code.  Jocko's book suggests one:
+If you aren't sure why your here, you can read our [[Warrior-Scientist-Priest]] explanation, which is our proposed model for what a real human being is.
 
-```
-“The Code. The Evaluation. The Protocols.” 
-is an essential handbook for grading your performance across all of 
-life’s responsibilities, 
-including health, physical fitness, personal conduct, professional conduct, 
-character, leadership, relationships, finance and emergency preparedness.
-```
-
-Jocko alludes to the importance of mental and spiritual development in his book - as he is both a storyteller and a guitar player - and the development of a balanced spiritually capable mindset.  We expand upon this by making those roles, the "scientist" and the "priest" explicit compliments to the "warrior".
-
-## What inspires you? 
-
-You want to be a football player.  Or an artist. Or maybe a musician.  Or maybe you want to build rockets. Whatever it is - you need to develop all aspects of the mind in order to have a great life.  Jerry Rice did yoga. Rob Zombie, one of the most creative rock stars of the 90's lives an extremely healthy lifestyle.  The actor who played wolverine, in the X-men, works out as hard as any professional athelete.  You are not a stereotype, you are a whole person.  Start acting like it.  Become a warrior, scientist, and a priest. 
-
-### Warrior
-
-Build yourself up to the point that you can run a mile in under 9 minutes, do at least 20 pushups contiguously, and being able to organize fun park workouts or sporting events, without a phone.  You should be able to throw a football or kick a soccer ball with reasonable accuracy, and you need to know how to swim.
-
-### Priest 
-
-Wether or not your a nerd, you should know the story of Jesus.  You should be able to draw some mythological figures whom inspire you by hand, like Thor or Rudolph.  You should be able to play some musical instrument.  
-
-### Scientist
-
-You must be able to estimate an angle, calculate the amount of energy required to move an automobile, by hand.  You must be able to reason about the genesis of the universe, the temperature of the sun, and the possibility of life on other planets.
+- A fully developed human can do 30 pushups and run a mile.
+- A fully developed human can draw a picture of something that inspires their imagination.
+- A fully developed human doesn't need the internet to have fun.
+- A fully developed human can take a joke.
 
 If you want to learn more about [[Why Storyworld Exists]], there's the link.  Otherwise.  Let's get to work and harden our minds.
 
