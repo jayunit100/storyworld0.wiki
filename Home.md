@@ -1,3 +1,12 @@
+```
+” What is really going on? Do these students blindly trust in Google to
+provide them with all the right answers, regardless of the task at hand? 
+- Is the first hit in Google the only thing that really matters? 
+- What is happening to creativity? 
+- What is happening to common sense? 
+```
+https://core.ac.uk/download/pdf/294826448.pdf
+
 # Welcome to the storyworld0 wiki!  
 
 We qoute many people on this site, like andrew huberman, jocko willink, and so on.  If at any time these people express political opinions, please know - we don't subscribe to them.  This site is apolitical.  Its not about the group.
@@ -5,17 +14,6 @@ We qoute many people on this site, like andrew huberman, jocko willink, and so o
 It's about: **the individual**. 
 
 **The individual** is a concept which has been left behind by the mass-hysteria of the internet.
-
-We qoute Joanna Lindstrom's PHD Thesis as part of the inspiration for why this resource is needed today:
-```
-” What is really going on? Do these students blindly trust in Google to
-provide them with all the right answers, regardless of the task at hand? 
-Is the first hit in
-Google the only thing that really matters? What is happening to creativity? What is
-happening to common sense? Alarm, concern as well as curiosity arose for what the near
-future would bring along. My mind was intrigued....
-```
-https://core.ac.uk/download/pdf/294826448.pdf
 
 The answer to this is No.  We won't let ourselves become blind pawns of the internet.  If you feel like you 
 are in this category - it's time to fix that.  Let's go.
