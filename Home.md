@@ -8,11 +8,16 @@ You must workout every day, period.  Do one of these if you're not sure what els
 
 ## Geometry
 
-Geometry is the basis for analytical reasoning and developing a mathematical mindset. It's also the basis for programming
+The most univeral and earliest form of abstract math utilized to understand the universe was Geometry.  Geometry is the basis for analytical reasoning and developing a mathematical mindset. It's also the basis for programming, with geometric proof's being the first introduction to pure logic that many people ever get.
+
+- [[geometry]]
 
 ## Physics
 
-The basics of physics which fuel's the universe areound us.   Not hiding from the math.
+The basics of physics which fuel's the universe areound us.   Not hiding from the math.  Physics gives us a way to reason about
+the broad array of complex and varied phenomena we see around us, in a way that unifies, rather than distinguishes these events. 
+
+- [[physics_1]]
 
 ## Music and Comics
 
@@ -21,15 +26,27 @@ isn't on tiktok.
 
 Read [our medium post on canonical culture](https://medium.com/@jayunit100/canonical-cultural-touchstones-for-the-modern-age-694549de055e)
 
+- [[music]]
+- [[comics]]
+
 ## Boardgames
 
 Learn to play modern [[Boardgames]], storytelling and science fiction, without the internet.
+
+The modern Boardgame is an invention that combines advanced artistic, probability, and storytelling concepts into
+one medium which demands complete focus and deep interpersonal engagement of the participants.  It introduces us to probabilistic
+reasoning as well as multidimensional, open, visual storytelling. 
+
+- [[transformers_deckbuilding_game]]
+- [[chess]]
+- ...
 
 ## Programming
 
 Programming languages are a mixture of language, poetry, and mathematics.  Studying them is an
 exploration in hardening of a logical mind.  You must learn programming. 
 
+- [[leetcode75]]
 
 ## Meta
 
