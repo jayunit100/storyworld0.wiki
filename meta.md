@@ -23,6 +23,12 @@ Our workouts are here: [[workouts]].
 - Print out the articles as soon as you can.  Take them with you.  
 - Buy books or check out books from your library which compliment them.
 
+## Politics
+
+no thank you
+
+We qoute many people on this site, like andrew huberman, jocko willink, and so on. If at any time these people express political opinions, please know - we don't subscribe to them. This site is apolitical. Its not about the group.
+
 ## Let's go
 
 If you're still here: [[Welcome to storyworld]]
