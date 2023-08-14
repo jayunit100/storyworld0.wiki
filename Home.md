@@ -33,7 +33,12 @@ However
 
 Now, if you're still here: Welcome to storyworld.
 
-## The warrior, scientist, priest
+# But also a scientist + priest
+
+The warrior needs the priest, to decide when not to fight.  And the scientist to build weapons.  
+You must be all 3. Or else, become a slave to one of them.
+
+You are not a slave. You're a whole person.  So, lets become one.
 
 If you aren't sure why your here, you can read our [[Warrior-Scientist-Priest]] explanation, which is our proposed model for what a real human being is.
 
