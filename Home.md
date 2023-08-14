@@ -22,4 +22,6 @@ Our workouts are here: [[workouts]].
 - Print out the articles as soon as you can.  Take them with you.  
 - Buy books or check out books from your library which compliment them.
 
-Now, if you're still here: [[Welcome to storyworld]]
+## Let's go
+
+If you're still here: [[Welcome to storyworld]]
