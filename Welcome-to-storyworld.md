@@ -4,15 +4,27 @@
 
 - [[Why Storyworld Exists]], there's the link.  Otherwise.  Let's get to work and harden our minds.
 
+## Workouts
+
+You must workout every day, period.  Do one of these if you're not sure what else to do[[workouts]].
+
 ## Geometry
+
+Geometry is the basis for analytical reasoning and developing a mathematical mindset. It's also the basis for programming
 
 ## Physics
 
-## Music
+The basics of physics which fuel's the universe areound us.   Not hiding from the math.
 
-## Comics
+## Music and Comics
+
+List of canonical stories, music, and comics which form todays modern mythology.
 
 ## Boardgames
 
-[[transformers-deckbuilding-game|Transformers Deckbuilding Game Guide]]
+Learn to play the [[transformers-deckbuilding-game|Transformers Deckbuilding Game Guide]].
 
+## Programming
+
+Programming languages are a mixture of language, poetry, and mathematics.  Studying them is an
+exploration in hardening of a logical mind.  You must learn programming. 
