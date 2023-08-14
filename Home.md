@@ -2,12 +2,14 @@
 
 This site is strictly apolitical: [[politics disclaimer]].
 
-It's about: **[[the individual]]**. 
+It's about: **the individual**. 
 
 **The individual** is a concept which has been left behind by the mass-hysteria of the internet.
 
 The answer to this is No.  We won't let ourselves become blind pawns of the internet.  If you feel like you 
 are in this category - it's time to fix that.  Let's go.
+
+[[the individual]] 
 
 # 1) Be a Warrior
 
