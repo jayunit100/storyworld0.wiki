@@ -1,5 +1,8 @@
 Welcome to storyworld.  This wiki is a `analoglife` resource, where you may plan the continued relentless pursuit of becoming an "eminently qualified human" in the cultivation of physical, creative, and analytical pursuits which broaden your horizons as a human, and connect you more deeply to those around you. 
 
+You will not find advanced knowledge here - rather - we focus on the basics, which we believe are all that is needed to become
+a master of any area.   Basic concepts, simple workouts like pushups, timeless legends, and excursions which enrich the soul. 
+
 ## Morning Gym
 
 You must workout every day, period.  Do one of these if you're not sure what else to do.  Every morning we challenge ourselves physically to set the tone of discipline and perseverance for the rest of our day.
