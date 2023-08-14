@@ -20,9 +20,16 @@ are in this category - it's time to fix that.  Let's go.
 
 ## Note: Physical fitness comes first
 
-1) This site is largely about math, science, music, board games, and comic books - however, if you aren't commited to being in peak physical condition, this resource is not for you.  We believe at the heart of everything, is your bodies ability to physically perform under duress.  
+1) This site is largely about math, science, music, board games, and comic books.
 
-2) This site serves as an alternative to your cellphone.  Print out the articles as soon as you can.  Take them with you.  By books or check out books from your library which compliment them.
+However
+- if you aren't commited to being in peak physical condition, this resource is not for you.  
+- we believe at the heart of everything, is your bodies ability to physically perform under duress.  
+
+2) This site serves as an alternative to your cellphone.  
+
+- Print out the articles as soon as you can.  Take them with you.  
+- Buy books or check out books from your library which compliment them.
 
 Now, if you're still here: Welcome to storyworld.
 
