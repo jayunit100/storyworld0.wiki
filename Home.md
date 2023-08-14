@@ -1,6 +1,6 @@
 Welcome to the storyworld0 wiki!
 
-## Note
+## Note: Physical fitness comes first
 
 1) This site is largely about math, science, music, board games, and comic books - however, if you aren't commited to being in peak physical condition, this resource is not for you.  We believe at the heart of everything, is your bodies ability to physically perform under duress.  
 
@@ -13,7 +13,11 @@ Now, if you're still here: Welcome to storyworld.
 We decompose these types of training and experiential wisdom into 3 categories:  The "Warrior", "Scientist", and "Priest".   We believe there is a Warrior, a Scientist, and a Preist in all of us.  As [Jocko's book](https://www.jockopublishing.com/the-code-the-evalution-the-protocol) suggests... We need a code.  Jocko's book suggests one:
 
 ```
-“The Code. The Evaluation. The Protocols.” is an essential handbook for grading your performance across all of life’s responsibilities, including health, physical fitness, personal conduct, professional conduct, character, leadership, relationships, finance and emergency preparedness.
+“The Code. The Evaluation. The Protocols.” 
+is an essential handbook for grading your performance across all of 
+life’s responsibilities, 
+including health, physical fitness, personal conduct, professional conduct, 
+character, leadership, relationships, finance and emergency preparedness.
 ```
 
 Jocko alludes to the importance of mental and spiritual development in his book - as he is both a storyteller and a guitar player - and the development of a balanced spiritually capable mindset.  We expand upon this by making those roles, the "scientist" and the "priest" explicit compliments to the "warrior".
