@@ -14,7 +14,10 @@ The basics of physics which fuel's the universe areound us.   Not hiding from th
 
 ## Music and Comics
 
-List of canonical stories, music, and comics which form todays modern mythology.
+List of canonical stories, music, and comics which form todays modern mythology.  Real music that 
+isn't on tiktok.  
+
+[https://medium.com/@jayunit100/canonical-cultural-touchstones-for-the-modern-age-694549de055e](medium post on canonical culture).
 
 ## Boardgames
 
