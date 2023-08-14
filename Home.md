@@ -18,7 +18,7 @@ It's about: **the individual**.
 The answer to this is No.  We won't let ourselves become blind pawns of the internet.  If you feel like you 
 are in this category - it's time to fix that.  Let's go.
 
-## 1) Be a Warrior
+# 1) Be a Warrior
 
 1) This site is largely about math, science, music, board games, and comic books.
 
@@ -33,7 +33,7 @@ However
 
 Now, if you're still here: Welcome to storyworld.
 
-# 2) Be a scientist + priest
+# 2) Be a Scientist + Priest
 
 The warrior needs the priest, to decide when not to fight.  And the scientist to build weapons.  
 You must be all 3. Or else, become a slave to one of them.
@@ -49,7 +49,7 @@ If you aren't sure why your here, you can read our [[Warrior-Scientist-Priest]] 
 
 If you want to learn more about [[Why Storyworld Exists]], there's the link.  Otherwise.  Let's get to work and harden our minds.
 
-# Now let's harden our minds...
+# Let's go
 
 Below are the basic canonical underpinnings of what we believe are today's greatest human endeavours, wether they are scientific, spiritual, creative, or athletic.  The below sections of this wiki are all easy to print out and engage with directly, no matter what your age is.  As you consume them, file issues against this wiki so we can improve them.
 
