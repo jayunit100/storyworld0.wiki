@@ -18,7 +18,7 @@ It's about: **the individual**.
 The answer to this is No.  We won't let ourselves become blind pawns of the internet.  If you feel like you 
 are in this category - it's time to fix that.  Let's go.
 
-## Be a Warrior
+## 1) Be a Warrior
 
 1) This site is largely about math, science, music, board games, and comic books.
 
@@ -33,7 +33,7 @@ However
 
 Now, if you're still here: Welcome to storyworld.
 
-# But also a scientist + priest
+# 2) Be a scientist + priest
 
 The warrior needs the priest, to decide when not to fight.  And the scientist to build weapons.  
 You must be all 3. Or else, become a slave to one of them.
