@@ -11,10 +11,6 @@ are in this category - it's time to fix that.  Let's go.
 
 [[the individual]] 
 
-# 1) Be a Warrior
-
-1) This site is largely about math, science, music, board games, and comic books.
-
 ## Start with the Workouts
 
 Our workouts are here: [[workouts]].
@@ -26,15 +22,7 @@ Our workouts are here: [[workouts]].
 - Print out the articles as soon as you can.  Take them with you.  
 - Buy books or check out books from your library which compliment them.
 
-Now, if you're still here: Welcome to storyworld.
-
-# 2) Be a Scientist + Priest
-
-Balance is important.
-
-Read our [[Warrior-Scientist-Priest]] explanation, which is our proposed model for what a real human being is.
-
-If you want to learn more about [[Why Storyworld Exists]], there's the link.  Otherwise.  Let's get to work and harden our minds.
+Now, if you're still here: [[Welcome to storyworld]]
 
 # Let's go
 
