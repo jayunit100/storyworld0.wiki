@@ -59,4 +59,4 @@ Below are the basic canonical underpinnings of what we believe are today's great
 
 
 
-[^1] https://core.ac.uk/download/pdf/294826448.pdf
+> asdf
