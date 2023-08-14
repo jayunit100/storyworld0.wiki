@@ -23,11 +23,12 @@ Learn to play the [[transformers-deckbuilding-game|Transformers Deckbuilding Gam
 Programming languages are a mixture of language, poetry, and mathematics.  Studying them is an
 exploration in hardening of a logical mind.  You must learn programming. 
 
+
+## Meta
+
 You know why you're here.  
 turn off your phone.  
 let's get to work.
-
-## Meta
 
 - Read the [[meta]] about page
 
