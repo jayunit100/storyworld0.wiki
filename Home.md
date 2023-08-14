@@ -1,4 +1,6 @@
-Welcome to the storyworld0 wiki!  We qoute many people on this site, like andrew huberman, jocko willink, and so on.  If at any time these people express political opinions, please know - we don't subscribe to them.  This site is apolitical.  Its not about the group.
+# Welcome to the storyworld0 wiki!  
+
+We qoute many people on this site, like andrew huberman, jocko willink, and so on.  If at any time these people express political opinions, please know - we don't subscribe to them.  This site is apolitical.  Its not about the group.
 
 It's about: **the individual**. 
 
@@ -7,7 +9,8 @@ It's about: **the individual**.
 We qoute Joanna Lindstrom's PHD Thesis as part of the inspiration for why this resource is needed today:
 ```
 ” What is really going on? Do these students blindly trust in Google to
-provide them with all the right answers, regardless of the task at hand? Is the first hit in
+provide them with all the right answers, regardless of the task at hand? 
+Is the first hit in
 Google the only thing that really matters? What is happening to creativity? What is
 happening to common sense? Alarm, concern as well as curiosity arose for what the near
 future would bring along. My mind was intrigued....
