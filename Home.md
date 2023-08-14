@@ -7,7 +7,7 @@ provide them with all the right answers, regardless of the task at hand?
 ```
 https://core.ac.uk/download/pdf/294826448.pdf
 
-# Welcome to the storyworld0 wiki!  
+# storyworld0
 
 We qoute many people on this site, like andrew huberman, jocko willink, and so on.  If at any time these people express political opinions, please know - we don't subscribe to them.  This site is apolitical.  Its not about the group.
 
