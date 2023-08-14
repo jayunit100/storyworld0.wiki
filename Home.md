@@ -1,4 +1,8 @@
-Confused? Check out the [[meta]] section.  Otherwise.  Let's get to work.
+[[meta]] section.
+
+You know why you're here.  
+turn off your phone.  
+let's get to work.
 
 # Become a Warrior Scientist Priest
 
