@@ -56,3 +56,7 @@ Below are the basic canonical underpinnings of what we believe are today's great
 ## Boardgames
 
 [[transformers-deckbuilding-game|Transformers Deckbuilding Game Guide]]
+
+
+
+[^1] https://core.ac.uk/download/pdf/294826448.pdf
