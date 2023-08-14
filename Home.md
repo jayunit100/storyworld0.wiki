@@ -1,4 +1,4 @@
-[[meta]]
+Confused? Check out the [[meta]] section.  Otherwise.  Let's get to work.
 
 # Become a Warrior Scientist Priest
 
