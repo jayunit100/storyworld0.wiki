@@ -18,13 +18,27 @@ We decompose these types of training and experiential wisdom into 3 categories: 
 
 Jocko alludes to the importance of mental and spiritual development in his book - as he is both a storyteller and a guitar player - and the development of a balanced spiritually capable mindset.  We expand upon this by making those roles, the "scientist" and the "priest" explicit compliments to the "warrior".
 
-## Example
+## What inspires you? 
 
-- The warrior: Build yourself up to the point that you can run a mile in under 9 minutes, do at least 20 pushups contiguously, and being able to organize fun park workouts or sporting events, without a phone.  You should be able to throw a football or kick a soccer ball with reasonable accuracy, and you need to know how to swim.
-- The priest: Wether or not your a nerd, you should know the story of Jesus.  You should be able to draw some mythological figures whom inspire you by hand, like Thor or Rudolph.  You should be able to play some musical instrument.  
-- The scientist: You must be able to estimate an angle, calculate the amount of energy required to move an automobile, by hand.  You must be able to reason about the genesis of the universe, the temperature of the sun, and the possibility of life on other planets.
+You want to be a football player.  Or an artist. Or maybe a musician.  Or maybe you want to build rockets. Whatever it is - you need to develop all aspects of the mind in order to have a great life.  Jerry Rice did yoga. Rob Zombie, one of the most creative rock stars of the 90's lives an extremely healthy lifestyle.  The actor who played wolverine, in the X-men, works out as hard as any professional athelete.  You are not a stereotype, you are a whole person.  Start acting like it.  Become a warrior, scientist, and a priest. 
+
+### Warrior
+
+Build yourself up to the point that you can run a mile in under 9 minutes, do at least 20 pushups contiguously, and being able to organize fun park workouts or sporting events, without a phone.  You should be able to throw a football or kick a soccer ball with reasonable accuracy, and you need to know how to swim.
+
+### Priest 
+
+Wether or not your a nerd, you should know the story of Jesus.  You should be able to draw some mythological figures whom inspire you by hand, like Thor or Rudolph.  You should be able to play some musical instrument.  
+
+### Scientist
+
+You must be able to estimate an angle, calculate the amount of energy required to move an automobile, by hand.  You must be able to reason about the genesis of the universe, the temperature of the sun, and the possibility of life on other planets.
 
 If you want to learn more about [[Why Storyworld Exists]], there's the link.  Otherwise.  Let's get to work and harden our minds.
+
+# Now let's harden our minds...
+
+Below are the basic canonical underpinnings of what we believe are today's greatest human endeavours, wether they are scientific, spiritual, creative, or athletic.  The below sections of this wiki are all easy to print out and engage with directly, no matter what your age is.  As you consume them, file issues against this wiki so we can improve them.
 
 ## Geometry
 
