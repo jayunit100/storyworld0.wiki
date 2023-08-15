@@ -51,8 +51,7 @@ The modern Boardgame is an invention that combines advanced artistic, probabilit
 one medium which demands complete focus and deep interpersonal engagement of the participants.  It introduces us to probabilistic
 reasoning as well as multidimensional, open, visual storytelling. 
 
-- [[Transformers Deckbuilding Game|transformers_deckbuilding_game]]
-- [[chess]]
+- [[Boardgames]]
 
 ## Programming
 
