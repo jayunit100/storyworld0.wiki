@@ -1,3 +1,4 @@
+[[Why Storyworld Exists]], there's the link.  Otherwise.  Let's get to work and harden our minds.
 
 ## We are all Warrior Scientist Priests
 
