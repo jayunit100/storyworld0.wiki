@@ -12,6 +12,8 @@ Rather, this is a place where you chisel your entire self, into one which, to th
 
 Learn basic concepts, do simple workouts like pushups, re-tell the timeless legends, and invest in creative projects which broaden your ability to envision new worlds for yourself and others. 
 
+We start with:
+
 ## Morning Gym
 
 You must workout every day, period.  Do one of these if you're not sure what else to do.  Every morning we challenge ourselves physically to set the tone of discipline and perseverance for the rest of our day.
