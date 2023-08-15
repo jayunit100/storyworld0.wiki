@@ -51,6 +51,12 @@ exploration in hardening of a logical mind.  You must learn programming.
 
 - [[basic_CS_problems_0]]
 
+## Projects
+
+Fun projects, that are disconnected, and deeply creative, that anyone can do.
+
+[[projects]]
+
 ## Meta
 
 You know why you're here.  
