@@ -7,7 +7,7 @@ a master of any area.   Basic concepts, simple workouts like pushups, timeless l
 
 You must workout every day, period.  Do one of these if you're not sure what else to do.  Every morning we challenge ourselves physically to set the tone of discipline and perseverance for the rest of our day.
 
-- [[workouts]]
+- [[Workouts 0]]
 
 ## Geometry
 
