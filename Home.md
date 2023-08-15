@@ -1,4 +1,7 @@
-Welcome to storyworld.  This wiki is a `analoglife` resource, where you may plan the continued relentless pursuit of becoming an "eminently qualified human" in the cultivation of physical, creative, and analytical pursuits which broaden your horizons as a human, and connect you more deeply to those around you. 
+Welcome to storyworld.  
+- This wiki is a `analoglife` resource, where you may plan the continued relentless pursuit of becoming an "eminently qualified human" in the cultivation of physical, creative, and analytical pursuits.
+- These pursuits broaden your horizons as a human, and connect you more deeply to those around you. 
+- We are not nerds. Or jocks.  Or any other stereotype.  We are humans and we are exploring our creative capacity in all dimensions equally.
 
 You will not find advanced knowledge here - rather - we focus on the basics, which we believe are all that is needed to become
 a master of any area.   Basic concepts, simple workouts like pushups, timeless legends, and excursions which enrich the soul. 
