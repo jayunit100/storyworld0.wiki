@@ -10,7 +10,7 @@ Rather, this is a place where you chisel your entire self, into one which, to th
 - You will not find advanced knowledge here - rather - we focus on the basics
 - we believe the basics are what make us strong 
 
-Learn basic concepts, do simple workouts like pushups, re-tell the timeless legends, and invest in creative projects which make you more creative. 
+Learn basic concepts, do simple workouts like pushups, re-tell the timeless legends, and invest in creative projects which broaden your ability to envision new worlds for yourself and others. 
 
 ## Morning Gym
 
