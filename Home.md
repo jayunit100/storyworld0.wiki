@@ -42,7 +42,6 @@ reasoning as well as multidimensional, open, visual storytelling.
 
 - [[transformers_deckbuilding_game]]
 - [[chess]]
-- ...
 
 ## Programming
 
