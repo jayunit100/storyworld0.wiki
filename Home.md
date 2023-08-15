@@ -29,8 +29,8 @@ isn't on tiktok.
 
 Read [our medium post on canonical culture](https://medium.com/@jayunit100/canonical-cultural-touchstones-for-the-modern-age-694549de055e)
 
-- [[music]]
-- [[comics]]
+- [[Music]]
+- [[Comics]]
 
 ## Boardgames
 
