@@ -6,8 +6,11 @@ Welcome to storyworld.
 
 Rather, this is a place where you chisel your entire self, into one which, to the best of your abilities, approximates that of a god.
 
-You will not find advanced knowledge here - rather - we focus on the basics, which we believe are all that is needed to become
-a master of any area.   Basic concepts, simple workouts like pushups, timeless legends, and excursions which enrich the soul. 
+
+- You will not find advanced knowledge here - rather - we focus on the basics
+- we believe the basics are what make us strong 
+
+Learn basic concepts, do simple workouts like pushups, re-tell the timeless legends, and invest in creative projects which make you more creative. 
 
 ## Morning Gym
 
