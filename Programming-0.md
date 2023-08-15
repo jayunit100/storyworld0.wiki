@@ -104,6 +104,26 @@ Once you have a lookup table, though, you simply are trading time for space: Spe
 The general problem of the two sum problem poses a question: How many times, can I select "two things" out of a collection of "N things"?  Each such event gives us one possible answer to the original problem of "is there a combination of two things which sum up to a value".
 
 
+However, to GENERALIZE our solution we cant just make more and more for loops.  We need to continually loop, over and over again, depending on how many different things we want to choose.  For example:
 
+```
+# check if 4 numbers sum to 100
+for i, v in [1,2,3,4,5,6,7,25,25,25,25]:
+   for ii, vv in [1,2,3,4,5,6,7,25,25,25,25]:
+       for iii, vvv in [1,2,3,4,5,6,7,25,25,25,25]:
+           for iiii, vvvv in [1,2,3,4,5,6,7,25,25,25,25]:
+               ### Trick to check if the number of unique elements in our final test set is == 4.
+               ### because, remember, we arent allowed to reuse the same # twice.
+               if len({i:1,ii:1,iii:1,iiii:1) == 4:
+                   # ignore the above line if your new to programming.  you'll get it eventually :)
+                   if v + vv + vvv + vvvv = 100:
+                       return [i,ii,iii,iiii]
+```
 
+The point of this horrendous function above is to demonstrate that, for every possible number
+of items we might be interested in, our current solution has to be completely re-written.
 
+## N Sum: Can we generalize the Two sum solution?
+
+One way to generalize our solution would be to autogenerate code somehow, and then run it. Yuck.
+But maybe theres a recursive solution?
