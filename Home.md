@@ -1,18 +1,8 @@
 Welcome to storyworld.  
-- This wiki is a `analoglife` resource, where you may plan the continued relentless pursuit of becoming an "eminently qualified human" in the cultivation of physical, creative, and analytical pursuits.
-- These pursuits broaden your horizons as a human, and connect you more deeply to those around you. 
-- We are not nerds. Or jocks.  Or any other stereotype.  We are humans and we are exploring our creative capacity in all dimensions equally.
-- If you want to be an ideal, a cartoon, or a personality type, this isnt a good place for you.  
 
-Rather, this is a place where you chisel your entire self, into one which, to the best of your abilities, approximates that of a god.
-
-
-- You will not find advanced knowledge here - rather - we focus on the basics
-- we believe the basics are what make us strong 
-
-Learn basic concepts, do simple workouts like pushups, re-tell the timeless legends, and invest in creative projects which broaden your ability to envision new worlds for yourself and others. 
-
-We start with morning gym.  That's your daily workout.
+- Ascend into your rightful place as a physical, spiritual, and scientific force for good.
+- Fight nihilism.
+- Start with your morning workout.
 
 ## Morning Gym
 
