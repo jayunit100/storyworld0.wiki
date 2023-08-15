@@ -13,14 +13,14 @@ You must workout every day, period.  Do one of these if you're not sure what els
 
 The most univeral and earliest form of abstract math utilized to understand the universe was Geometry.  Geometry is the basis for analytical reasoning and developing a mathematical mindset. It's also the basis for programming, with geometric proof's being the first introduction to pure logic that many people ever get.
 
-- [[geometry]]
+- [[Geometry 0]]
 
 ## Physics
 
 The basics of physics which fuel's the universe areound us.   Not hiding from the math.  Physics gives us a way to reason about
 the broad array of complex and varied phenomena we see around us, in a way that unifies, rather than distinguishes these events. 
 
-- [[physics_1]]
+- [[Physics 0]]
 
 ## Music and Comics
 
