@@ -12,7 +12,7 @@ Rather, this is a place where you chisel your entire self, into one which, to th
 
 Learn basic concepts, do simple workouts like pushups, re-tell the timeless legends, and invest in creative projects which broaden your ability to envision new worlds for yourself and others. 
 
-We start with:
+We start with morning gym.  That's your daily workout.
 
 ## Morning Gym
 
