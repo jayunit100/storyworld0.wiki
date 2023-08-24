@@ -1,5 +1,7 @@
 # Math and programming puzzles
 
+See https://gist.githubusercontent.com/krishnadey30/88c4e2f601e96597974c00185e479532/raw/792b08b799358fb3b93eb12397ed7dc2aadf0b15/LeetCodeQuestions.md for a plaintext link to the problem titles.
+
 Some of these puzzles assume you have a mentor that knows basic programming and mathematics. A quick introduction to 
 python, the simplest programming language to learn, is here.  It is perfect for learning about computer science puzzles without
 being an expert engineer.
@@ -15,6 +17,7 @@ This is one of the simplest programming problems that you'll ever work on.  But 
 Imagine you have a `list` of numbers.  `[1,2,3,4]`.  Can you tell me if any "2" of these add up to 5? 
 
 ```
+
 3+1 no
 1+2 no
 1+4 yes <-- Yes !
