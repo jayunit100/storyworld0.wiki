@@ -248,8 +248,7 @@ of items we might be interested in, our current solution has to be completely re
 One way to generalize our solution would be to autogenerate code somehow, and then run it. Yuck.
 But maybe theres a recursive solution?
 
-```
-
+ 
 The point of this horrendous function above is to demonstrate that, for every possible number
 of items we might be interested in, our current solution has to be completely re-written.
 
