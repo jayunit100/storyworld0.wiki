@@ -109,7 +109,7 @@ The general problem of the two sum problem poses a question: How many times, can
 
 However, to GENERALIZE our solution we cant just make more and more for loops.  We need to continually loop, over and over again, depending on how many different things we want to choose.  For example:
 
-```
+
 # Math and programming puzzles
 
 See https://gist.githubusercontent.com/krishnadey30/88c4e2f601e96597974c00185e479532/raw/792b08b799358fb3b93eb12397ed7dc2aadf0b15/LeetCodeQuestions.md for a plaintext link to the problem titles.
