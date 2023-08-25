@@ -245,14 +245,46 @@ of items we might be interested in, our current solution has to be completely re
 
 ## N Sum: Can we generalize the Two sum solution?
 
-One way to generalize our solution would be to autogenerate code somehow, and then run it. Yuck.
-But maybe theres a recursive solution?
+- One way to generalize our solution would be to autogenerate code somehow, and then run it. Yuck.
+- But maybe theres a recursive solution?
 
- 
-The point of this horrendous function above is to demonstrate that, for every possible number
-of items we might be interested in, our current solution has to be completely re-written.
+Actually you can, because  imagine that we want to calculate "kSum" where:
 
-## N Sum: Can we generalize the Two sum solution?
+- n =  a list of numbers (like say, `[3,1,10]`).
+- k =  a number (i.e. two, for two-sum), in this next example, we'll use `2` again.
+- t = a **target** number (like 4).
+Then you could imagine a function:
+```
+ksum([3,1,10], 2, 4)
+```
+This function would:
+- pick 3, and then run `ksum([1,10],1)` because
+  - if you PICK 3, then theres only 2 numbers left, 1 and 10
+  - since the target is 4, 4-3=1, and so the NEW target you want to sum up to is 1.
+Then intuitively:
+- `ksum([1,10],1, 1)` is obviously solvable in a trival way - theres exactly ONE way to pick ONE number from `[1,10]` such that 3+n=4.  
 
-One way to generalize our solution would be to autogenerate code somehow, and then run it. Yuck.
-But maybe theres a recursive solution?
+So we have
+```
+ksum([3,1,10], 2, 4)...
+
+try? 3  + ( ksum([3,1,10]-{3}, 1, 1) = ksum([3,1,0]-{3}, 1, 1) = 1 ) = 3 + 1 = 4
+try? 1 ... 
+try? 10 ...
+```
+
+We thus have a suggestion for a program:
+```
+for every n0 in the list of numbers:
+   calculate wether there is any ksum for up to n-1 choices of numbers, that adds to t-n0.
+```
+
+This way, we can provide an arbitrary list of numbers, and an arbitrary "k" value (of how many numbers we can choose), and recursively calculate the solution by assuming that eventually, at the bottom once k = 1, theres a trivial way to solve `kSum(n, 1, t)`, by just iterating through all of "n" and seeing if n0=t.
+
+Lets now write the code for this
+
+```
+......
+```
+
+
