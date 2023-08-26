@@ -1,1 +1,1 @@
-[0-two-sum.md](0-two-sum.md)
+[0-two-sum](0-two-sum)
