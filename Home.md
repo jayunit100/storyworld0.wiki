@@ -48,7 +48,7 @@ reasoning as well as multidimensional, open, visual storytelling.
 Programming languages are a mixture of language, poetry, and mathematics.  Studying them is an
 exploration in hardening of a logical mind.  You must learn programming. 
 
-- [[Programming 0]]
+- [[Algorithms]]
 
 ## Projects
 
