@@ -1,1 +1,1 @@
-[two-sum/0-two-sum.md](An introduction to the two-sum problem)
+[two-sum/0-two-sum.md](two-sum/0-two-sum.md)
