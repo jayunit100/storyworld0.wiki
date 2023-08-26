@@ -1,1 +1,1 @@
-[0-two-sum](0-two-sum)
+[An introduction to the Two Sum Problem](0-two-sum)
