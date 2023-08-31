@@ -1,8 +1,8 @@
 Welcome to storyworld.  
 
-- Ascend into your rightful place as a physical, spiritual, and scientific force for good.
-- Fight nihilism.
-- Start with your morning workout.
+- Make yourself "stronger, faster, better".
+- Fight nihilism. 
+- Connect with others by ruthelessly cultivating creative hobbies.
 
 ## Curriculum
 
