@@ -14,17 +14,24 @@ So we have
 ```
     ksum([3,1,10], 2, 4)...
 
-    try? 3  + ( ksum([3,1,10]-{3}, 1, 1) = ksum([3,1,0]-{3}, 1, 1) = 1 ) = 3 + 1 = 4
+    try? 
+         3  + ( 
+                 ksum([3,1,10]-{3}, 1, 1) = 4 
+         )
     try? 1 ... 
     try? 10 ...
 ```
 
-We thus have a suggestion for a program:
-```
-    for every n0 in the list of numbers:
-    calculate wether there is any ksum for up to n-1 choices of numbers, that adds to t-n0.
-```
+We landed our solution on the first shot: 
+- Picking 3, with the goal of *summing to 4*
+- We could then search the list `[1,10]` for something that solved 3 + x = 4
+- This translates to `n choose 1` such, such that the sum of the choices = 1... 
+- The answer to that is , of course, 1, which was the first element in `[1,10]`
 
-This way, we can provide an arbitrary list of numbers, and an arbitrary "k" value (of how many numbers we can choose), and recursively calculate the solution by assuming that eventually, at the bottom once k = 1, theres a trivial way to solve `kSum(n, 1, t)`, by just iterating through all of "n" and seeing if n0=t.
+Thus, we can solve the "pick 2" out of `[3,1,10]` which sum to 4, by
+- describing it as `ksum([3,1,10], 2, 4)` and then observing the recursive solution of `n choose 2` which breaks down into
+  - pick the first number, out of the total `k`, and remove it from the list (thats where we picked 3)
+  - then see if you can generate whats remaining, by adding up to `k-1` elements to the original choices (thats where we picked 1) 
 
 
+This naturally suggests a program we can write, i.e. in python.  Thats what we'll do next.  But make sure you trace this algorithm out by hand first.
