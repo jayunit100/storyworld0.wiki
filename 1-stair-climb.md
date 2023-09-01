@@ -14,6 +14,7 @@ In how many unique ways, can you climb to the top?
 ```  
     _ <-- top
   _|
-_|    <-- start
+_|    
+      <-- start
 ```
 
