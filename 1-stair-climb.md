@@ -11,7 +11,8 @@ In how many unique ways, can you climb to the top?
 
  ## To start, lets do it manually as usual...
 
-``` _ <-- top
+```  
+    _ <-- top
   _|
 _|    <-- start
 ```
