@@ -2,6 +2,15 @@
 
 This is the list of all the fundamental computer science problems you should know how to solve if you have a trained mind.
 
+## Editorials
+
+Some of these problems, we have editorials on, which give you an example of the level of depth at which you should analyze a problem.
+
+- [The Two Sum (n k) Problem](0-two-sum)
+- [Stair Climbing Calculation](1-stair-climb)
+- [Array product Except self](2-array-product-except-self)
+
+
 # Arrays
 
 ## Two Sum: Find indices that add up to a target.
@@ -125,3 +134,4 @@ Output: True
 
 Input: [[0, 0, 0], [1, 1, 0], [1, 1, 0]]
 Output: 4
+
