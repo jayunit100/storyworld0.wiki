@@ -21,7 +21,60 @@ The way you do that?
 
 Now the next section (we'll add later) is... how to trim the amount to extra arrays from 3 (left, right, output) to 2 (just output). Note that there is no requirement to do this "in place".  
 
+
+## Ultimate solution.
+
+The ultimate solution lies in initially doing the nested array, then implementing 
+the algorithm where you do a double passthrough to make left/right arrays, and then finally
+condensing the right array passthrough into a "as-you-go" multiplication, with the fundamental equation being:
+
+```
+   # Running multiplier from the RIGHT side, keeps getting larger...
+   x *= nums[i+1]
+   # Output = the LEFT components times the current RIGHT side multiplier.... 
+   output[i] = output[i]*x
+
+   # i.e. @ i = 2, you get
+   # x *= 4            ### nums[3] is the final array element, 4
+   # output[2] = 4 * 2 ### 2 is the value of output[2], which is the 3rd array element  
+```
+Visually, thinking of `output[2]`, you get .... 
+```
+   #           * <------- output[2] is this column
+   # [   1  1  2  6  ]
+   # [   24 12 8  6  ]
+```
+Overall the code is:
+```
+def productExceptSelf(self, nums: List[int]) -> List[int]:
+        output = [1]*len(nums)
+        x = 1
+        # starting from here ---> (0,1) (1,2) (2,3) (3,4)
+        for i,v in enumerate(nums):
+            if i == 0:
+                continue
+            # i = 1,2 or 3
+            x *= nums[i-1]
+            # input = _ 2 3 4
+            # output = _ 1 2 6
+            output[i] = x
+
+        # a = (0,1) (1,2) (2,3) (3,4) <------ starting from here...        
+        # out = (0,1) (1,1) (2,2) (3,6) 
+        # final_out = (0,24) (1,12) (2,8) (3,6)
+        x = 1
+        # [3,-1) by -1
+        for i in range(len(nums)-1,-1,-1):
+            if i == len(nums)-1:
+                continue
+            # i = 2, x= 1 * 4 * 2 --> x = 8
+            x *= nums[i+1]
+            output[i] = output[i]*x
+        return output
+```
+
 However its a worthy excersize to ask yourself - can you prove why you cannot do this in place? 
+
 
 
 ## The Unit Test
